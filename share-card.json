@@ -1,0 +1,22 @@
+{
+  "day": "Day096",
+  "title": "壁かけ紙型メーカー",
+  "purpose_line_ja": "壁に飾る前に、額・棚・穴位置・避けたい場所を紙型として試すツールです。",
+  "use_case_line_ja": "壁に穴を開ける前、位置や高さが合うか不安な時に使います。",
+  "input_panel_title": "壁・飾る物・避ける場所を足す",
+  "input_label": "wall_object_hole_obstacle_rows",
+  "start_sample": "A4ポスター / 30 | 小さな棚 / 45",
+  "how_it_works_line_ja": "紙型プレビューと安全余白を見る。",
+  "main_cta": "穴を開ける前で試す",
+  "output_label": "壁の紙型プレビューです",
+  "output_preview_sample": "壁面キャンバスに紙型の輪郭と穴位置が出て、スイッチや家具の避け枠だけ薄赤く重なる画面",
+  "output_preview_result": "壁かけ紙型プレビューと穴位置メモ",
+  "result_object_label": "貼って試す紙型",
+  "preview_tokens": [
+    "寸法紙型プレビューキャンバス",
+    "たまに使う実用",
+    "壁かけ紙型プレビューと穴位置メモ"
+  ],
+  "ui_variant": "layout",
+  "palette_motif": "壁紙型オリーブ"
+}

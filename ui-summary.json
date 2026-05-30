@@ -1,0 +1,11 @@
+{
+  "title": "壁かけ紙型メーカー",
+  "archetype": "canvas_fit_preview",
+  "interaction_model": "editable_wall_objects_to_paper_template",
+  "primary_layout": "dimension_editor_with_wall_canvas",
+  "result_presentation_style": "wall_template_overlay_and_hole_notes",
+  "palette_motif": "壁紙型オリーブ",
+  "main_cta": "穴を開ける前で試す",
+  "intro_variant": "wall_template",
+  "ui_variant": "layout"
+}
